@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দোকানের ডিজিটাল বাকির খাতা</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>মোতির দোকান - ডিজিটাল খাতা</h1>
+
+        <!-- সার্চ সেকশন -->
+        <div class="card">
+            <h3>কাস্টমার খুঁজুন</h3>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="নাম বা মোবাইল নাম্বার লিখুন...">
+                <button onclick="searchCustomer()">খুঁজুন</button>
+            </div>
+            <div id="searchResult" class="result-area"></div>
+        </div>
+
+        <!-- এন্ট্রি সেকশন -->
+        <div class="card">
+            <h3>নতুন হিসাব এন্ট্রি</h3>
+            <div class="form-group">
+                <input type="text" id="custName" placeholder="কাস্টমারের নাম">
+                <input type="text" id="custPhone" placeholder="মোবাইল নাম্বার">
+                <input type="number" id="amount" placeholder="টাকার পরিমাণ">
+               <!-- সব কাস্টমারের লিস্ট দেখানোর সেকশন -->
+<div class="card" style="margin-top: 20px;">
+    <h3>সব কাস্টমারের তালিকা</h3>
+    <button onclick="showAllCustomers()" style="background-color: #007bff; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; width: 100%;">
+        সব কাস্টমার একসাথে দেখুন
+    </button>
+    
+    <!-- এখানে সবার লিস্ট লোড হবে -->
+    <div id="allCustomersList" style="margin-top: 15px; display: none;"></div>
+</div>
+                <div class="btn-group">
+                    <button class="btn-baki" onclick="addHisaab('baki')">বাকি যোগ করুন</button>
+                    <button class="btn-zama" onclick="addHisaab('zama')">টাকা জমা নিন</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- জাভাস্ক্রিপ্ট ফাইল লিংক (আগের কমেন্টে বানান ভুল ছিল, স্ক্রিপ্ট ট্যাগে src হবে) -->
+    <script src="app.js"></script>
+</body>
+</html>
